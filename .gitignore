@@ -1,0 +1,8 @@
+node_modules
+.next
+out
+.vercel
+.env*
+research/contact.jpg
+public/images/*.jpg
+research/photo-order.json
