@@ -1,3 +1,4 @@
+import "./google-name.css";
 import type { Metadata } from "next";
 import "./globals.css";
 
@@ -6,7 +7,7 @@ const storeName = "北の味 海来";
 const description =
   "札幌駅・さっぽろ駅から徒歩約5分の北の味 海来。旬の海鮮、刺身、握り寿司、北海道の地酒、コース、予約、営業時間、アクセスをご案内します。";
 
-export const metadata: Metadata = {
+const originalMetadata: Metadata = {
   verification: { google: "ayHXvvh7MAYyEd0yabm5xYrI98qeN_1bfcLkvUPkbrM" },
   metadataBase: new URL(siteUrl),
   title: `${storeName}｜札幌駅徒歩約5分`,
@@ -51,3 +52,5 @@ export default function RootLayout({
     </html>
   );
 }
+
+export const metadata = {...originalMetadata, title:"北の味 海来｜和食海鮮居酒屋 札幌駅", openGraph:{...originalMetadata.openGraph,title:"北の味 海来｜和食海鮮居酒屋 札幌駅"},twitter:{...originalMetadata.twitter,title:"北の味 海来｜和食海鮮居酒屋 札幌駅"}};

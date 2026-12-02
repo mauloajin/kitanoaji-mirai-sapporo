@@ -3,8 +3,8 @@ const menuGroups: [string, [string, string][]][] = [["お刺身｜Sashimi", [["�
 const siteUrl = "https://kitanoaji-mirai-sapporo.vercel.app";
 
 const store = {
-  name: "北の味 海来",
-  displayName: "北の味 海来",
+  name: "北の味 海来｜和食海鮮居酒屋 札幌駅",
+  displayName: "北の味 海来｜和食海鮮居酒屋 札幌駅",
   reading: "ミライ",
   englishName: "Kita no Aji Mirai",
   type: "和食・海鮮・居酒屋・郷土料理",
@@ -141,7 +141,7 @@ const faqs = [
 ];
 
 const areasJa = [
-  "北の味 海来", "北の味 海来 ミライ", "海来 札幌", "海来 札幌駅", "札幌駅", "JR札幌駅",
+  "北の味 海来｜和食海鮮居酒屋 札幌駅", "北の味 海来 ミライ", "海来 札幌", "海来 札幌駅", "札幌駅", "JR札幌駅",
   "さっぽろ駅", "さっぽろ駅6番出口", "札幌市", "札幌市中央区", "北4条西6丁目",
   "エターナルパンセビル", "北海道", "札幌駅南口", "札幌駅前", "道庁赤れんが庁舎周辺",
 ];
@@ -174,7 +174,7 @@ const restaurantJsonLd = {
   "@context": "https://schema.org",
   "@type": "Restaurant",
   "@id": `${siteUrl}/#restaurant`,
-  name: store.name,
+  name: "北の味 海来｜和食海鮮居酒屋 札幌駅",
   alternateName: [store.displayName, `北の味 海来（${store.reading}）`, store.englishName],
   url: siteUrl,
   image: `${siteUrl}/images/sashimi.webp`,
@@ -255,10 +255,7 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
       <header className="site-header">
-        <a className="brand" href="#top" aria-label={`${store.name} トップ`}>
-          <span className="brand-jp">北の味 海来</span>
-          <span className="brand-en">KITA NO AJI MIRAI · SAPPORO</span>
-        </a>
+        <a className="brand google-store-brand" href="#top" aria-label={`${store.name} トップ`}>{"北の味 海来｜和食海鮮居酒屋 札幌駅"}</a>
         <nav aria-label="メインナビゲーション">
           <a href="#cuisine">料理</a>
           <a href="#course">コース</a>
@@ -276,11 +273,7 @@ export default function Home() {
           <div className="hero-shade" />
           <div className="hero-copy">
             <p className="hero-kicker">札幌駅・さっぽろ駅　和食／海鮮／居酒屋／郷土料理</p>
-            <h1 id="hero-title" aria-label={store.name}>
-              <span>北の味</span>
-              <span>海来</span>
-              <small>KITA NO AJI MIRAI</small>
-            </h1>
+            <h1 id="hero-title" aria-label={store.name} className="google-store-title">{"北の味 海来｜和食海鮮居酒屋 札幌駅"}</h1>
             <p className="hero-line">北の海の旬と、<br />北海道の地酒を一席に。</p>
             <p className="hero-lead">
               札幌駅から徒歩約5分。旬の刺身、握り寿司、焼き物を、<br />北海道の日本酒とともに楽しむ和食海鮮居酒屋です。
@@ -408,7 +401,7 @@ export default function Home() {
         <section className="information section-sand" id="info">
           <SectionTitle index="05" en="RESTAURANT INFORMATION">店舗情報。</SectionTitle>
           <div className="info-grid">
-            <dl className="info-list">
+            <dl className="info-list"><div className="google-store-name-row"><dt>店名</dt><dd>{"北の味 海来｜和食海鮮居酒屋 札幌駅"}</dd></div>
               <div><dt>正式店名</dt><dd>{store.name}</dd></div>
               <div><dt>読み方</dt><dd>北の味 海来（ミライ）</dd></div>
               <div><dt>英語名</dt><dd>{store.englishName}</dd></div>
@@ -446,7 +439,7 @@ export default function Home() {
               <span className="map-station">SAPPORO STATION / EXIT 6</span>
               <span className="route" aria-hidden="true" />
               <span className="map-pin" aria-hidden="true">海</span>
-              <strong>北の味 海来</strong>
+              <strong>{"北の味 海来｜和食海鮮居酒屋 札幌駅"}</strong>
               <small>APPROX. 5 MINUTES ON FOOT</small>
             </div>
           </div>
@@ -527,7 +520,7 @@ export default function Home() {
       </main>
 
       <footer>
-        <div className="footer-brand"><strong>北の味 海来</strong><span>KITA NO AJI MIRAI · SAPPORO</span></div>
+        <div className="footer-brand google-store-brand">{"北の味 海来｜和食海鮮居酒屋 札幌駅"}</div>
         <address>{store.name}<br />{store.address}<br /><a href={`tel:${store.phone.replaceAll("-", "")}`}>{store.phone}</a></address>
         <nav className="footer-nav" aria-label="フッターナビゲーション">
           <a href="#cuisine">料理</a><a href="#course">コース</a><a href="#info">店舗情報</a><a href="#access">アクセス</a><a href="#english">English</a>
